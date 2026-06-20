@@ -1,0 +1,59 @@
+R version 4.5.2 (2025-10-31 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 22631)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Chinese (Simplified)_China.utf8  LC_CTYPE=Chinese (Simplified)_China.utf8   
+[3] LC_MONETARY=Chinese (Simplified)_China.utf8 LC_NUMERIC=C                               
+[5] LC_TIME=Chinese (Simplified)_China.utf8    
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+ [1] DESeq_1.39.0        readr_2.2.0         tibble_3.3.1        dplyr_1.2.0         patchwork_1.3.2    
+ [6] GSVA_2.4.8          survminer_0.5.1     survival_3.8-3      ggpubr_0.6.3        ggplot2_4.0.2      
+[11] Biobase_2.70.0      BiocGenerics_0.56.0 generics_0.1.4     
+
+loaded via a namespace (and not attached):
+  [1] DBI_1.2.3                   gridExtra_2.3               GSEABase_1.72.0            
+  [4] rlang_1.1.7                 magrittr_2.0.4              otel_0.2.0                 
+  [7] matrixStats_1.5.0           compiler_4.5.2              RSQLite_2.4.6              
+ [10] mgcv_1.9-4                  systemfonts_1.3.1           png_0.1-8                  
+ [13] vctrs_0.7.1                 memuse_4.2-3                pkgconfig_2.0.3            
+ [16] SpatialExperiment_1.20.0    crayon_1.5.3                fastmap_1.2.0              
+ [19] backports_1.5.0             magick_2.9.1                XVector_0.50.0             
+ [22] labeling_0.4.3              KMsurv_0.1-6                tzdb_0.5.0                 
+ [25] graph_1.88.1                ragg_1.5.0                  purrr_1.2.1                
+ [28] bit_4.6.0                   xfun_0.56                   cachem_1.1.0               
+ [31] beachmat_2.26.0             blob_1.3.0                  rhdf5filters_1.22.0        
+ [34] DelayedArray_0.36.0         Rhdf5lib_1.32.0             BiocParallel_1.44.0        
+ [37] broom_1.0.12                irlba_2.3.7                 parallel_4.5.2             
+ [40] R6_2.6.1                    RColorBrewer_1.1-3          car_3.1-5                  
+ [43] GenomicRanges_1.62.1        Rcpp_1.1.1                  Seqinfo_1.0.0              
+ [46] SummarizedExperiment_1.40.0 knitr_1.51                  zoo_1.8-15                 
+ [49] IRanges_2.44.0              Matrix_1.7-4                splines_4.5.2              
+ [52] tidyselect_1.2.1            rstudioapi_0.18.0           abind_1.4-8                
+ [55] codetools_0.2-20            lattice_0.22-7              withr_3.0.2                
+ [58] KEGGREST_1.50.0             S7_0.2.1                    evaluate_1.0.5             
+ [61] survMisc_0.5.6              Biostrings_2.78.0           pillar_1.11.1              
+ [64] MatrixGenerics_1.22.0       carData_3.0-6               stats4_4.5.2               
+ [67] vroom_1.7.0                 hms_1.1.4                   S4Vectors_0.48.0           
+ [70] sparseMatrixStats_1.22.0    scales_1.4.0                xtable_1.8-4               
+ [73] glue_1.8.0                  tools_4.5.2                 data.table_1.18.2.1        
+ [76] ScaledMatrix_1.18.0         annotate_1.88.0             ggsignif_0.6.4             
+ [79] XML_3.99-0.22               rhdf5_2.54.1                grid_4.5.2                 
+ [82] tidyr_1.3.2                 AnnotationDbi_1.72.0        SingleCellExperiment_1.32.0
+ [85] nlme_3.1-168                BiocSingular_1.26.1         HDF5Array_1.38.0           
+ [88] Formula_1.2-5               cli_3.6.5                   rsvd_1.0.5                 
+ [91] km.ci_0.5-6                 textshaping_1.0.4           S4Arrays_1.10.1            
+ [94] gtable_0.3.6                rstatix_0.7.3               SparseArray_1.10.8         
+ [97] rjson_0.2.23                farver_2.1.2                memoise_2.0.1              
+[100] lifecycle_1.0.5             h5mread_1.2.1               httr_1.4.8                 
+[103] bit64_4.6.0-1              
